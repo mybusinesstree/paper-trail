@@ -1,0 +1,524 @@
+{
+  "AL": {
+    "name": "Alabama",
+    "office": "Attorney General · Consumer Interest Division",
+    "phone": "334-242-7335",
+    "link": "https://www.alabamaag.gov/consumer-complaint/",
+    "source": "https://www.alabamaag.gov/consumer-complaint/",
+    "note": "After assignment, watch for a letter with your consumer specialist’s name and contact information.",
+    "page": 2,
+    "call": "Could you connect me with the Consumer Interest Division? I’m asking about Anthropic’s Claude device checks. I used Claude [personally / for work] and don’t know whether my device was included. Does your office handle this type of privacy concern? What should I send, and where? If another office handles it, may I have its name and number?"
+  },
+  "AK": {
+    "name": "Alaska",
+    "office": "Department of Law · Consumer Protection Unit",
+    "phone": "907-269-5200",
+    "link": "https://law.alaska.gov/consumer/",
+    "source": "https://law.alaska.gov/consumer/",
+    "note": "Ask whether informal mediation fits your case. Outside Anchorage, the unit also lists 888-576-2529.",
+    "page": 3,
+    "call": "Could you connect me with the Consumer Protection Unit? I’m asking about Anthropic’s Claude device checks. I used Claude [personally / for work] and don’t know whether my device was included. Does your office handle this type of privacy concern? What should I send, and where? If another office handles it, may I have its name and number?"
+  },
+  "AZ": {
+    "name": "Arizona",
+    "office": "Attorney General · Consumer Information and Complaints",
+    "phone": "602-542-5763",
+    "link": "https://www.azag.gov/complaints/consumer",
+    "source": "https://www.azag.gov/complaints/consumer",
+    "note": "This is the Phoenix contact. In Tucson call 520-628-6648. Ask how to include a dated copy of the notice you saw.",
+    "page": 4,
+    "call": "Could you connect me with the Consumer Information and Complaints? I’m asking about Anthropic’s Claude device checks. I used Claude [personally / for work] and don’t know whether my device was included. Does your office handle this type of privacy concern? What should I send, and where? If another office handles it, may I have its name and number?"
+  },
+  "AR": {
+    "name": "Arkansas",
+    "office": "Attorney General · Consumer Protection",
+    "phone": "800-482-8982",
+    "link": "https://arkansasag.gov/file-a-complaint/",
+    "source": "https://arkansasag.gov/divisions/public-protection/consumer-protection/",
+    "note": "Use the consumer complaint option. Ask how to describe software you installed for free if there is no purchase receipt.",
+    "page": 5,
+    "call": "Could you connect me with the Consumer Protection? I’m asking about Anthropic’s Claude device checks. I used Claude [personally / for work] and don’t know whether my device was included. Does your office handle this type of privacy concern? What should I send, and where? If another office handles it, may I have its name and number?"
+  },
+  "CA": {
+    "name": "California",
+    "office": "Attorney General · Public Inquiry Unit",
+    "phone": "916-210-6276",
+    "link": "https://oag.ca.gov/contact/consumer-complaint-against-business-or-company",
+    "source": "https://oag.ca.gov/contact",
+    "note": "The AG form permits forwarding to the business. For a California privacy rights issue, check the Privacy Protection Agency’s separate guidance.",
+    "extra": [
+      "California Privacy Protection Agency",
+      "https://privacy.ca.gov/tips/submit-complaint/"
+    ],
+    "page": 6,
+    "call": "Could you connect me with the Public Inquiry Unit? I’m asking about Anthropic’s Claude device checks. I used Claude [personally / for work] and don’t know whether my device was included. Does your office handle this type of privacy concern? What should I send, and where? If another office handles it, may I have its name and number?"
+  },
+  "CO": {
+    "name": "Colorado",
+    "office": "Attorney General · Consumer Protection",
+    "phone": "720-508-6000",
+    "link": "https://coag.gov/file-a-complaint/data-privacy-data-breach/",
+    "source": "https://coag.gov/about-us/",
+    "note": "Ask the main line for the data privacy team. Describe the device checks and use the privacy option. Only report a breach if you have evidence of one.",
+    "page": 7,
+    "call": "Could you connect me with the Consumer Protection? I’m asking about Anthropic’s Claude device checks. I used Claude [personally / for work] and don’t know whether my device was included. Does your office handle this type of privacy concern? What should I send, and where? If another office handles it, may I have its name and number?"
+  },
+  "CT": {
+    "name": "Connecticut",
+    "office": "Attorney General · Consumer Assistance Unit",
+    "phone": "860-808-5420",
+    "link": "https://portal.ct.gov/ag/common/complaint-form-landing-page",
+    "source": "https://portal.ct.gov/AG/Contact-the-Attorney-Generals-Office/Contact-the-Attorney-Generals-Office",
+    "note": "Review the state privacy FAQs first. For a Connecticut Data Privacy Act complaint, select Consumer Data Privacy on the electronic form.",
+    "page": 8,
+    "call": "Could you connect me with the Consumer Assistance Unit? I’m asking about Anthropic’s Claude device checks. I used Claude [personally / for work] and don’t know whether my device was included. Does your office handle this type of privacy concern? What should I send, and where? If another office handles it, may I have its name and number?"
+  },
+  "DE": {
+    "name": "Delaware",
+    "office": "Department of Justice · Consumer Protection Unit",
+    "phone": "800-220-5424",
+    "link": "https://attorneygeneral.delaware.gov/fraud/privacy-complaint-form/",
+    "source": "https://attorneygeneral.delaware.gov/contact/",
+    "note": "Ask which route fits your concern. The department has separate privacy and general consumer forms. A subscription billing issue may need the general route.",
+    "extra": [
+      "General consumer complaints",
+      "https://attorneygeneral.delaware.gov/fraud/cpu/complaint/"
+    ],
+    "page": 9,
+    "call": "Could you connect me with the Consumer Protection Unit? I’m asking about Anthropic’s Claude device checks. I used Claude [personally / for work] and don’t know whether my device was included. Does your office handle this type of privacy concern? What should I send, and where? If another office handles it, may I have its name and number?"
+  },
+  "DC": {
+    "name": "District of Columbia",
+    "office": "Office of the Attorney General · Consumer and Tenant Response",
+    "phone": "202-442-9828",
+    "link": "https://oag.dc.gov/consumer-protection/submit-consumer-complaint",
+    "source": "https://oag.dc.gov/consumer-protection",
+    "note": "Ask the consumer team about a software service. For a routing question you can also write to consumer.protection@dc.gov.",
+    "page": 10,
+    "call": "Could you connect me with the Consumer and Tenant Response? I’m asking about Anthropic’s Claude device checks. I used Claude [personally / for work] and don’t know whether my device was included. Does your office handle this type of privacy concern? What should I send, and where? If another office handles it, may I have its name and number?"
+  },
+  "FL": {
+    "name": "Florida",
+    "office": "Department of Agriculture and Consumer Services · Consumer Services",
+    "phone": "800-435-7352",
+    "link": "https://www.fdacs.gov/Contact-Us/File-a-Complaint",
+    "source": "https://www.fdacs.gov/Contact-Us",
+    "note": "Ask Consumer Assistance where to direct an app disclosure issue. Spanish assistance is available at 800-352-9832.",
+    "page": 11,
+    "call": "Could you connect me with the Consumer Services? I’m asking about Anthropic’s Claude device checks. I used Claude [personally / for work] and don’t know whether my device was included. Does your office handle this type of privacy concern? What should I send, and where? If another office handles it, may I have its name and number?"
+  },
+  "GA": {
+    "name": "Georgia",
+    "office": "Attorney General · Consumer Protection Division",
+    "phone": "404-651-8600",
+    "link": "https://consumer.georgia.gov/resolve-your-dispute/how-do-i-file-complaint/consumer-complaint-form",
+    "source": "https://consumer.georgia.gov/",
+    "note": "Contact Anthropic first. Georgia’s form covers paid personal or household transactions and excludes business or profit transactions. Submissions enter public records. Ask for a referral if you used a free or work account.",
+    "page": 12,
+    "call": "Could you connect me with the Consumer Protection Division? I’m asking about Anthropic’s Claude device checks. I used Claude [personally / for work] and don’t know whether my device was included. Does your office handle this type of privacy concern? What should I send, and where? If another office handles it, may I have its name and number?"
+  },
+  "HI": {
+    "name": "Hawaii",
+    "office": "Commerce and Consumer Affairs · Consumer Resource Center",
+    "phone": "844-808-3222",
+    "link": "https://cca.hawaii.gov/ocp/",
+    "source": "https://cca.hawaii.gov/ocp/faqs/",
+    "note": "Choose option 3 and ask about the Office of Consumer Protection. Ask which parts of an inquiry or complaint can be released for public review.",
+    "page": 13,
+    "call": "Could you connect me with the Consumer Resource Center? I’m asking about Anthropic’s Claude device checks. I used Claude [personally / for work] and don’t know whether my device was included. Does your office handle this type of privacy concern? What should I send, and where? If another office handles it, may I have its name and number?"
+  },
+  "ID": {
+    "name": "Idaho",
+    "office": "Attorney General · Consumer Protection",
+    "phone": "208-334-2424",
+    "link": "https://www.ag.idaho.gov/consumer-protection/",
+    "source": "https://www.ag.idaho.gov/consumer-protection/",
+    "note": "Choose File Consumer Complaint. Ask which documents the office wants if the app store processed your subscription.",
+    "page": 14,
+    "call": "Could you connect me with the Consumer Protection? I’m asking about Anthropic’s Claude device checks. I used Claude [personally / for work] and don’t know whether my device was included. Does your office handle this type of privacy concern? What should I send, and where? If another office handles it, may I have its name and number?"
+  },
+  "IL": {
+    "name": "Illinois",
+    "office": "Attorney General · Consumer Fraud Bureau",
+    "phone": "800-386-5438",
+    "link": "https://illinoisattorneygeneral.gov/File-A-Complaint",
+    "source": "https://illinoisattorneygeneral.gov/consumer-protection/",
+    "note": "Chicago hotline shown. Springfield is 800-243-0618, Carbondale is 800-243-0607 and the Spanish hotline is 866-310-8398.",
+    "page": 15,
+    "call": "Could you connect me with the Consumer Fraud Bureau? I’m asking about Anthropic’s Claude device checks. I used Claude [personally / for work] and don’t know whether my device was included. Does your office handle this type of privacy concern? What should I send, and where? If another office handles it, may I have its name and number?"
+  },
+  "IN": {
+    "name": "Indiana",
+    "office": "Attorney General · Consumer Protection Division",
+    "phone": "317-232-6330",
+    "link": "https://secure.in.gov/attorneygeneral/consumers/consumer-complaints/general-consumer-complaint",
+    "source": "https://secure.in.gov/attorneygeneral/consumers/consumer-complaints/general-consumer-complaint",
+    "note": "Start with General Consumer Complaint. For follow-up help, put your assigned case number in the subject if writing to consumerprotection@atg.in.gov.",
+    "page": 16,
+    "call": "Could you connect me with the Consumer Protection Division? I’m asking about Anthropic’s Claude device checks. I used Claude [personally / for work] and don’t know whether my device was included. Does your office handle this type of privacy concern? What should I send, and where? If another office handles it, may I have its name and number?"
+  },
+  "IA": {
+    "name": "Iowa",
+    "office": "Attorney General · Consumer Protection Division",
+    "phone": "515-281-5926",
+    "link": "https://www.iowaattorneygeneral.gov/for-consumers/file-a-consumer-complaint/",
+    "source": "https://www.iowaattorneygeneral.gov/what-we-do/divisions/consumer-protection",
+    "note": "Outside the Des Moines metro area, the division also lists 888-777-4590. Ask how to add a later response from Anthropic to your file.",
+    "page": 17,
+    "call": "Could you connect me with the Consumer Protection Division? I’m asking about Anthropic’s Claude device checks. I used Claude [personally / for work] and don’t know whether my device was included. Does your office handle this type of privacy concern? What should I send, and where? If another office handles it, may I have its name and number?"
+  },
+  "KS": {
+    "name": "Kansas",
+    "office": "Attorney General · Consumer Protection Hotline",
+    "phone": "800-432-2310",
+    "link": "https://www.ag.ks.gov/file-a-complaint",
+    "source": "https://www.ag.ks.gov/about-us/contact-us",
+    "note": "Describe whether you subscribed personally or through a business. Ask the hotline which complaint category covers a digital service.",
+    "page": 18,
+    "call": "Could you connect me with the Consumer Protection Hotline? I’m asking about Anthropic’s Claude device checks. I used Claude [personally / for work] and don’t know whether my device was included. Does your office handle this type of privacy concern? What should I send, and where? If another office handles it, may I have its name and number?"
+  },
+  "KY": {
+    "name": "Kentucky",
+    "office": "Attorney General · Office of Consumer Protection",
+    "phone": "502-696-5389",
+    "link": "https://www.ag.ky.gov/about/Office-Divisions/OCP/Pages/default.aspx",
+    "source": "https://www.ag.ky.gov/about/Office-Divisions/OCP/Pages/default.aspx",
+    "note": "Ask about a general consumer complaint involving app disclosures. Identify any subscription charge separately from your privacy question.",
+    "page": 19,
+    "call": "Could you connect me with the Office of Consumer Protection? I’m asking about Anthropic’s Claude device checks. I used Claude [personally / for work] and don’t know whether my device was included. Does your office handle this type of privacy concern? What should I send, and where? If another office handles it, may I have its name and number?"
+  },
+  "LA": {
+    "name": "Louisiana",
+    "office": "Attorney General · Consumer Protection Hotline",
+    "phone": "800-351-4889",
+    "link": "https://www.ag.louisiana.gov/Consumer/Disputes",
+    "source": "https://ag.louisiana.gov/Division/PublicProtection",
+    "note": "Use the consumer dispute route. Ask whether your request for a written explanation can be handled through the dispute process.",
+    "page": 20,
+    "call": "Could you connect me with the Consumer Protection Hotline? I’m asking about Anthropic’s Claude device checks. I used Claude [personally / for work] and don’t know whether my device was included. Does your office handle this type of privacy concern? What should I send, and where? If another office handles it, may I have its name and number?"
+  },
+  "ME": {
+    "name": "Maine",
+    "office": "Attorney General · Consumer Mediation",
+    "phone": "207-626-8849",
+    "link": "https://www1.maine.gov/ag/about-us/contact",
+    "source": "https://www1.maine.gov/ag/about-us/contact",
+    "note": "Ask about mediation with the business. The contact page lists the online complaint service and an alternate number, 800-436-2131.",
+    "page": 21,
+    "call": "Could you connect me with the Consumer Mediation? I’m asking about Anthropic’s Claude device checks. I used Claude [personally / for work] and don’t know whether my device was included. Does your office handle this type of privacy concern? What should I send, and where? If another office handles it, may I have its name and number?"
+  },
+  "MD": {
+    "name": "Maryland",
+    "office": "Attorney General · Consumer Protection Division",
+    "phone": "410-528-8662",
+    "link": "https://oag.maryland.gov/our-office/Pages/consumer-protection-division.aspx",
+    "source": "https://oag.maryland.gov/our-office/Pages/consumer-protection-division.aspx",
+    "note": "Call the consumer hotline about an app or subscription. Ask whether your question belongs with mediation or privacy enforcement.",
+    "page": 22,
+    "call": "Could you connect me with the Consumer Protection Division? I’m asking about Anthropic’s Claude device checks. I used Claude [personally / for work] and don’t know whether my device was included. Does your office handle this type of privacy concern? What should I send, and where? If another office handles it, may I have its name and number?"
+  },
+  "MA": {
+    "name": "Massachusetts",
+    "office": "Attorney General · Consumer Advocacy and Response Division",
+    "phone": "617-727-8400",
+    "link": "https://www.mass.gov/how-to/file-a-consumer-complaint",
+    "source": "https://www.mass.gov/how-to/file-a-consumer-complaint",
+    "note": "Use the hotline for an information request or to update an existing case. For a new complaint, review the filing steps before uploading anything.",
+    "page": 23,
+    "call": "Could you connect me with the Consumer Advocacy and Response Division? I’m asking about Anthropic’s Claude device checks. I used Claude [personally / for work] and don’t know whether my device was included. Does your office handle this type of privacy concern? What should I send, and where? If another office handles it, may I have its name and number?"
+  },
+  "MI": {
+    "name": "Michigan",
+    "office": "Attorney General · Consumer Protection Team",
+    "phone": "517-335-7599",
+    "link": "https://www.michigan.gov/consumerprotection/complaints",
+    "source": "https://www.michigan.gov/ag/consumer-protection",
+    "note": "For a general consumer complaint, keep the file number from the confirmation screen. Michigan residents can also call 877-765-8388.",
+    "page": 24,
+    "call": "Could you connect me with the Consumer Protection Team? I’m asking about Anthropic’s Claude device checks. I used Claude [personally / for work] and don’t know whether my device was included. Does your office handle this type of privacy concern? What should I send, and where? If another office handles it, may I have its name and number?"
+  },
+  "MN": {
+    "name": "Minnesota",
+    "office": "Attorney General · Consumer Assistance",
+    "phone": "651-296-3353",
+    "link": "https://www.ag.state.mn.us/Office/Complaint.asp",
+    "source": "https://www.ag.state.mn.us/default.asp",
+    "note": "Outside the Twin Cities, try 800-657-3787. Review the Data Privacy Complaint Form for device concerns. Ask where a billing issue belongs.",
+    "page": 25,
+    "call": "Could you connect me with the Consumer Assistance? I’m asking about Anthropic’s Claude device checks. I used Claude [personally / for work] and don’t know whether my device was included. Does your office handle this type of privacy concern? What should I send, and where? If another office handles it, may I have its name and number?"
+  },
+  "MS": {
+    "name": "Mississippi",
+    "office": "Attorney General · Consumer Protection Division",
+    "phone": "601-359-3680",
+    "link": "https://attorneygenerallynnfitch.com/divisions/consumer-protection/",
+    "source": "https://www.sos.ms.gov/sites/default/files/publications/Judicial%20Branch%20and%20Legal%20Resources_2026.pdf#page=7",
+    "note": "Ask the main office to connect you with Consumer Protection for a software disclosure issue. Confirm the current intake method before sending evidence.",
+    "page": 26,
+    "call": "Could you connect me with the Consumer Protection Division? I’m asking about Anthropic’s Claude device checks. I used Claude [personally / for work] and don’t know whether my device was included. Does your office handle this type of privacy concern? What should I send, and where? If another office handles it, may I have its name and number?"
+  },
+  "MO": {
+    "name": "Missouri",
+    "office": "Attorney General · Consumer Protection Hotline",
+    "phone": "800-392-8222",
+    "link": "https://ago.mo.gov/get-help/programs-services-from-a-z/consumer-complaints/",
+    "source": "https://ago.mo.gov/get-help/programs-services-from-a-z/consumer-complaints/",
+    "note": "Ask the hotline how to report an app privacy concern if you have no dollar loss to enter on a form.",
+    "page": 27,
+    "call": "Could you connect me with the Consumer Protection Hotline? I’m asking about Anthropic’s Claude device checks. I used Claude [personally / for work] and don’t know whether my device was included. Does your office handle this type of privacy concern? What should I send, and where? If another office handles it, may I have its name and number?"
+  },
+  "MT": {
+    "name": "Montana",
+    "office": "Department of Justice · Office of Consumer Protection",
+    "phone": "406-444-4500",
+    "link": "https://dojmt.gov/office-of-consumer-protection/",
+    "source": "https://dojmt.gov/office-of-consumer-protection/",
+    "note": "The office also lists 800-481-6896. Ask whether the issue should go through consumer complaints or a privacy specialist.",
+    "page": 28,
+    "call": "Could you connect me with the Office of Consumer Protection? I’m asking about Anthropic’s Claude device checks. I used Claude [personally / for work] and don’t know whether my device was included. Does your office handle this type of privacy concern? What should I send, and where? If another office handles it, may I have its name and number?"
+  },
+  "NE": {
+    "name": "Nebraska",
+    "office": "Attorney General · Consumer Protection",
+    "phone": "402-471-2785",
+    "link": "https://protectthegoodlife.nebraska.gov/",
+    "source": "https://protectthegoodlife.nebraska.gov/",
+    "note": "Look for File a Data Privacy Complaint. The general complaint option is also available for a separate billing concern.",
+    "page": 29,
+    "call": "Could you connect me with the Consumer Protection? I’m asking about Anthropic’s Claude device checks. I used Claude [personally / for work] and don’t know whether my device was included. Does your office handle this type of privacy concern? What should I send, and where? If another office handles it, may I have its name and number?"
+  },
+  "NV": {
+    "name": "Nevada",
+    "office": "Attorney General · Bureau of Consumer Protection",
+    "phone": "702-486-3132",
+    "link": "https://www.ag.nv.gov/about/office-organization/bureau-of-consumer-protection/",
+    "source": "https://www.ag.nv.gov/about/office-organization/bureau-of-consumer-protection/",
+    "note": "Ask the bureau which complaint category fits software disclosures. Its toll-free contact is 888-434-9989.",
+    "page": 30,
+    "call": "Could you connect me with the Bureau of Consumer Protection? I’m asking about Anthropic’s Claude device checks. I used Claude [personally / for work] and don’t know whether my device was included. Does your office handle this type of privacy concern? What should I send, and where? If another office handles it, may I have its name and number?"
+  },
+  "NH": {
+    "name": "New Hampshire",
+    "office": "Department of Justice · Consumer Protection and Antitrust Bureau",
+    "phone": "603-271-3641",
+    "link": "https://www.doj.nh.gov/citizens/consumer-protection-antitrust-bureau",
+    "source": "https://www.doj.nh.gov/sites/g/files/ehbemt721/files/inline-documents/sonh/consumer-insight-august-2024-kia-hyundai_0.pdf#page=1",
+    "note": "Call the bureau to request the current privacy complaint route. Ask whether it needs your earlier request to the company and any response.",
+    "page": 31,
+    "call": "Could you connect me with the Consumer Protection and Antitrust Bureau? I’m asking about Anthropic’s Claude device checks. I used Claude [personally / for work] and don’t know whether my device was included. Does your office handle this type of privacy concern? What should I send, and where? If another office handles it, may I have its name and number?"
+  },
+  "NJ": {
+    "name": "New Jersey",
+    "office": "Division of Consumer Affairs · Consumer Service Center",
+    "phone": "973-504-6200",
+    "link": "https://www.njconsumeraffairs.gov/OCP",
+    "source": "https://www.njconsumeraffairs.gov/OCP",
+    "note": "Ask for the Office of Consumer Protection. For a general routing question, the center lists AskConsumerAffairs@dca.njoag.gov.",
+    "page": 32,
+    "call": "Could you connect me with the Consumer Service Center? I’m asking about Anthropic’s Claude device checks. I used Claude [personally / for work] and don’t know whether my device was included. Does your office handle this type of privacy concern? What should I send, and where? If another office handles it, may I have its name and number?"
+  },
+  "NM": {
+    "name": "New Mexico",
+    "office": "Department of Justice · Consumer Affairs",
+    "phone": "505-490-4060",
+    "link": "https://secure.nmdoj.gov/ECS/ECSIntakeTypeGroups",
+    "source": "https://nmdoj.gov/wp-content/uploads/NMDOJ-Complaint-Form-English.pdf",
+    "note": "This is the number on the department’s complaint form. Ask which consumer category fits an app and how to submit supporting material securely.",
+    "page": 33,
+    "call": "Could you connect me with the Consumer Affairs? I’m asking about Anthropic’s Claude device checks. I used Claude [personally / for work] and don’t know whether my device was included. Does your office handle this type of privacy concern? What should I send, and where? If another office handles it, may I have its name and number?"
+  },
+  "NY": {
+    "name": "New York",
+    "office": "Attorney General · Bureau of Internet and Technology",
+    "phone": "800-771-7755",
+    "link": "https://ag.ny.gov/file-complaint/consumer",
+    "source": "https://ag.ny.gov/file-complaint/consumer",
+    "note": "Select Technology and privacy for an app disclosure issue. For a separate purchase dispute, ask whether the Department of State can assist.",
+    "extra": [
+      "Department of State consumer assistance",
+      "https://dos.ny.gov/file-consumer-complaint"
+    ],
+    "page": 34,
+    "call": "Could you connect me with the Bureau of Internet and Technology? I’m asking about Anthropic’s Claude device checks. I used Claude [personally / for work] and don’t know whether my device was included. Does your office handle this type of privacy concern? What should I send, and where? If another office handles it, may I have its name and number?"
+  },
+  "NC": {
+    "name": "North Carolina",
+    "office": "Department of Justice · Consumer Assistance",
+    "phone": "919-716-6000",
+    "link": "https://ncdoj.gov/file-a-complaint/consumer-complaint/",
+    "source": "https://ncdoj.gov/file-a-complaint/consumer-complaint/",
+    "note": "Call if you need help with the general consumer form. Ask how to describe a company outside North Carolina that supplied an app in your state.",
+    "page": 35,
+    "call": "Could you connect me with the Consumer Assistance? I’m asking about Anthropic’s Claude device checks. I used Claude [personally / for work] and don’t know whether my device was included. Does your office handle this type of privacy concern? What should I send, and where? If another office handles it, may I have its name and number?"
+  },
+  "ND": {
+    "name": "North Dakota",
+    "office": "Attorney General · Consumer Protection Division",
+    "phone": "701-328-3404",
+    "link": "https://attorneygeneral.nd.gov/consumer-resources/consumer-complaints/",
+    "source": "https://attorneygeneral.nd.gov/consumer-resources/",
+    "note": "In North Dakota you can also call 800-472-2600. Use Consumer Complaints and explain whether you are asking about disclosures or a charge.",
+    "page": 36,
+    "call": "Could you connect me with the Consumer Protection Division? I’m asking about Anthropic’s Claude device checks. I used Claude [personally / for work] and don’t know whether my device was included. Does your office handle this type of privacy concern? What should I send, and where? If another office handles it, may I have its name and number?"
+  },
+  "OH": {
+    "name": "Ohio",
+    "office": "Attorney General · Consumer Protection Section",
+    "phone": "800-282-0515",
+    "link": "https://www.ohioattorneygeneral.gov/about-ag/service-divisions/consumer-protection",
+    "source": "https://www.ohioattorneygeneral.gov/about-ag/service-divisions/consumer-protection",
+    "note": "Ask the Help Center for the consumer complaint route for an online service. Explain who billed you and which company provided the app.",
+    "page": 37,
+    "call": "Could you connect me with the Consumer Protection Section? I’m asking about Anthropic’s Claude device checks. I used Claude [personally / for work] and don’t know whether my device was included. Does your office handle this type of privacy concern? What should I send, and where? If another office handles it, may I have its name and number?"
+  },
+  "OK": {
+    "name": "Oklahoma",
+    "office": "Attorney General · Consumer Protection Unit",
+    "phone": "405-521-2029",
+    "link": "https://oklahoma.gov/oag/complaints-tiplines/complaints/consumer.html",
+    "source": "https://oklahoma.gov/oag/about/divisions/cpu.html",
+    "note": "Choose Consumer Complaint for a business practice. You can ask about routing at ConsumerProtection@oag.ok.gov.",
+    "page": 38,
+    "call": "Could you connect me with the Consumer Protection Unit? I’m asking about Anthropic’s Claude device checks. I used Claude [personally / for work] and don’t know whether my device was included. Does your office handle this type of privacy concern? What should I send, and where? If another office handles it, may I have its name and number?"
+  },
+  "OR": {
+    "name": "Oregon",
+    "office": "Department of Justice · Consumer Hotline",
+    "phone": "877-877-9392",
+    "link": "https://www.doj.state.or.us/consumer-protection/id-theft-data-breaches/privacy/",
+    "source": "https://www.doj.state.or.us/consumer-protection/id-theft-data-breaches/privacy/",
+    "note": "The hotline takes questions about whether an issue belongs under Oregon’s consumer privacy law. Read the privacy guidance before selecting a complaint form.",
+    "page": 39,
+    "call": "Could you connect me with the Consumer Hotline? I’m asking about Anthropic’s Claude device checks. I used Claude [personally / for work] and don’t know whether my device was included. Does your office handle this type of privacy concern? What should I send, and where? If another office handles it, may I have its name and number?"
+  },
+  "PA": {
+    "name": "Pennsylvania",
+    "office": "Attorney General · Bureau of Consumer Protection",
+    "phone": "800-441-2555",
+    "link": "https://www.attorneygeneral.gov/submit-a-complaint/consumer-en/",
+    "source": "https://www.attorneygeneral.gov/contact/",
+    "note": "Start with Consumer Complaints. Ask which office will receive any later correspondence and how to reference your submission.",
+    "page": 40,
+    "call": "Could you connect me with the Bureau of Consumer Protection? I’m asking about Anthropic’s Claude device checks. I used Claude [personally / for work] and don’t know whether my device was included. Does your office handle this type of privacy concern? What should I send, and where? If another office handles it, may I have its name and number?"
+  },
+  "RI": {
+    "name": "Rhode Island",
+    "office": "Attorney General · Consumer Protection",
+    "phone": "401-274-4400",
+    "link": "https://riag.ri.gov/forms/consumer-complaint?language=en",
+    "source": "https://riag.ri.gov/forms/consumer-complaint?language=en",
+    "note": "Choose prompt 1 if the online form or security check is difficult to use. Ask for help submitting a consumer complaint.",
+    "page": 41,
+    "call": "Could you connect me with the Consumer Protection? I’m asking about Anthropic’s Claude device checks. I used Claude [personally / for work] and don’t know whether my device was included. Does your office handle this type of privacy concern? What should I send, and where? If another office handles it, may I have its name and number?"
+  },
+  "SC": {
+    "name": "South Carolina",
+    "office": "Department of Consumer Affairs",
+    "phone": "803-734-4200",
+    "link": "https://consumer.sc.gov/consumer-resources/consumer-complaints",
+    "source": "https://consumer.sc.gov/",
+    "note": "Use Consumer Complaints and review the submission instructions. Ask which parts of your account might appear in a complaint search.",
+    "page": 42,
+    "call": "Could you connect me with the Department of Consumer Affairs? I’m asking about Anthropic’s Claude device checks. I used Claude [personally / for work] and don’t know whether my device was included. Does your office handle this type of privacy concern? What should I send, and where? If another office handles it, may I have its name and number?"
+  },
+  "SD": {
+    "name": "South Dakota",
+    "office": "Attorney General · Division of Consumer Protection",
+    "phone": "605-773-4400",
+    "link": "https://consumer.sd.gov/complaintform.aspx",
+    "source": "https://consumer.sd.gov/complaintform.aspx",
+    "note": "You can ask for a paper form if needed. Keep a copy of the form and the documents you submit.",
+    "page": 43,
+    "call": "Could you connect me with the Division of Consumer Protection? I’m asking about Anthropic’s Claude device checks. I used Claude [personally / for work] and don’t know whether my device was included. Does your office handle this type of privacy concern? What should I send, and where? If another office handles it, may I have its name and number?"
+  },
+  "TN": {
+    "name": "Tennessee",
+    "office": "Attorney General · Division of Consumer Affairs",
+    "phone": "615-741-4737",
+    "link": "https://www.tn.gov/attorneygeneral/working-for-tennessee/consumer/file-a-complaint.html",
+    "source": "https://www.tn.gov/attorneygeneral/working-for-tennessee/consumer/file-a-complaint.html",
+    "note": "For receipt questions, allow processing time and then call or write to consumer.affairs@ag.tn.gov. Include an existing reference if available.",
+    "page": 44,
+    "call": "Could you connect me with the Division of Consumer Affairs? I’m asking about Anthropic’s Claude device checks. I used Claude [personally / for work] and don’t know whether my device was included. Does your office handle this type of privacy concern? What should I send, and where? If another office handles it, may I have its name and number?"
+  },
+  "TX": {
+    "name": "Texas",
+    "office": "Attorney General · Consumer Protection Hotline",
+    "phone": "800-621-0508",
+    "link": "https://www.texasattorneygeneral.gov/consumer-protection/file-consumer-complaint",
+    "source": "https://www.texasattorneygeneral.gov/contact-us",
+    "note": "Review the Privacy complaint option for improper collection or sharing. Texas warns that complaints are public. Keep private information out of your narrative.",
+    "page": 45,
+    "call": "Could you connect me with the Consumer Protection Hotline? I’m asking about Anthropic’s Claude device checks. I used Claude [personally / for work] and don’t know whether my device was included. Does your office handle this type of privacy concern? What should I send, and where? If another office handles it, may I have its name and number?"
+  },
+  "UT": {
+    "name": "Utah",
+    "office": "Commerce · Division of Consumer Protection",
+    "phone": "801-530-6601",
+    "link": "https://commerce.utah.gov/dcp/complaint/",
+    "source": "https://commerce.utah.gov/dcp/",
+    "note": "Review the division’s complaint choices. Ask whether the state’s privacy process applies to a free account or a subscription used at work.",
+    "page": 46,
+    "call": "Could you connect me with the Division of Consumer Protection? I’m asking about Anthropic’s Claude device checks. I used Claude [personally / for work] and don’t know whether my device was included. Does your office handle this type of privacy concern? What should I send, and where? If another office handles it, may I have its name and number?"
+  },
+  "VT": {
+    "name": "Vermont",
+    "office": "Attorney General · Consumer Assistance Program",
+    "phone": "800-649-2424",
+    "link": "https://ago.vermont.gov/cap",
+    "source": "https://ago.vermont.gov/cap",
+    "note": "The program serves consumers and small businesses. Describe your type of account before asking for help. You can also write to AGO.CAP@vermont.gov.",
+    "page": 47,
+    "call": "Could you connect me with the Consumer Assistance Program? I’m asking about Anthropic’s Claude device checks. I used Claude [personally / for work] and don’t know whether my device was included. Does your office handle this type of privacy concern? What should I send, and where? If another office handles it, may I have its name and number?"
+  },
+  "VA": {
+    "name": "Virginia",
+    "office": "Attorney General · Consumer Protection Hotline",
+    "phone": "804-786-2042",
+    "link": "https://www.oag.state.va.us/consumer-protection/index.php/file-a-complaint",
+    "source": "https://www.oag.state.va.us/consumer-protection/",
+    "note": "Use the filing page to identify the appropriate agency. Ask the hotline which route covers a privacy request the company did not answer.",
+    "page": 48,
+    "call": "Could you connect me with the Consumer Protection Hotline? I’m asking about Anthropic’s Claude device checks. I used Claude [personally / for work] and don’t know whether my device was included. Does your office handle this type of privacy concern? What should I send, and where? If another office handles it, may I have its name and number?"
+  },
+  "WA": {
+    "name": "Washington",
+    "office": "Attorney General · Consumer Resource Center",
+    "phone": "206-464-6684",
+    "link": "https://www.atg.wa.gov/file-complaint",
+    "source": "https://www.atg.wa.gov/consumer-protection",
+    "note": "Within Washington you can also use 800-551-4636. Ask about the paper form if you cannot submit online.",
+    "page": 49,
+    "call": "Could you connect me with the Consumer Resource Center? I’m asking about Anthropic’s Claude device checks. I used Claude [personally / for work] and don’t know whether my device was included. Does your office handle this type of privacy concern? What should I send, and where? If another office handles it, may I have its name and number?"
+  },
+  "WV": {
+    "name": "West Virginia",
+    "office": "Attorney General · Consumer Protection Division",
+    "phone": "800-368-8808",
+    "link": "https://ago.wv.gov/consumer-protection/file-complaint-consumer-protection-division",
+    "source": "https://ago.wv.gov/consumer-protection/file-complaint-consumer-protection-division",
+    "note": "Business owners with questions about consumer protection laws can call 304-558-8986. Ask about educational help and eligibility before filing.",
+    "page": 50,
+    "call": "Could you connect me with the Consumer Protection Division? I’m asking about Anthropic’s Claude device checks. I used Claude [personally / for work] and don’t know whether my device was included. Does your office handle this type of privacy concern? What should I send, and where? If another office handles it, may I have its name and number?"
+  },
+  "WI": {
+    "name": "Wisconsin",
+    "office": "Agriculture, Trade and Consumer Protection · Consumer Protection Bureau",
+    "phone": "800-422-7128",
+    "link": "https://datcp.wi.gov/Pages/Programs_Services/Complaints.aspx",
+    "source": "https://datcp.wi.gov/Pages/Programs_Services/ConsumerProtection.aspx",
+    "note": "Use the department’s complaint choices. Ask which category covers a software service collecting device information.",
+    "page": 51,
+    "call": "Could you connect me with the Consumer Protection Bureau? I’m asking about Anthropic’s Claude device checks. I used Claude [personally / for work] and don’t know whether my device was included. Does your office handle this type of privacy concern? What should I send, and where? If another office handles it, may I have its name and number?"
+  },
+  "WY": {
+    "name": "Wyoming",
+    "office": "Attorney General · Consumer Protection and Antitrust Unit",
+    "phone": "307-777-8962",
+    "link": "https://ag.wyo.gov/law-office-division/consumer-protection-and-antitrust-unit/consumer-complaints",
+    "source": "https://ag.wyo.gov/law-office-division/consumer-protection-and-antitrust-unit",
+    "note": "The unit excludes business-to-business transactions and private contract disputes. Ask for a referral if either applies.",
+    "page": 52,
+    "call": "Could you connect me with the Consumer Protection and Antitrust Unit? I’m asking about Anthropic’s Claude device checks. I used Claude [personally / for work] and don’t know whether my device was included. Does your office handle this type of privacy concern? What should I send, and where? If another office handles it, may I have its name and number?"
+  }
+}

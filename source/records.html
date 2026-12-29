@@ -1,0 +1,82 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'sha256-@HASH@'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Paper Trail | Check your Claude records</title><link rel="icon" href="@MARK@"><style>@CSS@
+main{width:min(1020px,92%);margin:36px auto}
+header,footer{width:min(1020px,92%)}
+h1{font-size:clamp(35px,5vw,54px);margin-bottom:14px}
+h2{font-size:30px;margin:0 0 16px}
+h3{font-size:20px}
+article,.panel{background:white;border:1px solid var(--line);padding:clamp(16px,3vw,28px);margin:20px 0}
+details{margin:12px 0}
+summary{cursor:pointer;color:var(--green);font-weight:bold}
+p{margin:.6em 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid>div{min-width:0}
+li{margin-bottom:5px}
+#results{margin-top:16px}
+#message,.warning{color:#883416}
+#status{font-weight:bold;color:var(--green)}
+#summary{min-height:300px;font:16px/1.5 var(--sans)}
+.priv{background:#fff1df;padding:15px;border-left:4px solid #b64b1b}
+fieldset{border:none;padding:0;margin:0;min-width:0}
+code{font-size:14px}
+input[type=file]{max-width:100%}
+input[type=file]::file-selector-button{padding:8px;margin-right:8px}
+@media(max-width:680px){.grid{display:block}.brand{font-size:17px}header a:last-child{max-width:109px}main{margin:22px auto}.safe{padding:15px}}
+</style></head><body>
+<header><div class="brand"><img src="@MARK@" width="34" height="34" alt="">Paper Trail</div><a href="index.html#papertrail" target="_blank" rel="noopener noreferrer">Letter builder ↗</a></header>
+<main>
+<div class="tag">Paper Trail &nbsp; / &nbsp; Free offline tool</div>
+<h1>Check your Claude records</h1>
+<p class="deck">Did a check start? Was a report sent? See what your saved records can tell you. <a href="#community" style="display:inline-block;font:600 16px var(--sans)">Open source · MIT license ↓</a></p>
+<p class="safe"><strong>This app only reads records you choose.</strong> It cannot inspect another app, reconstruct missing history or tell what was inside encrypted traffic. A permission, a network connection or an empty report cannot establish whether Anthropic ran its test on you or copied a particular file.</p>
+@INSTALL@<section class="panel"><h2>1 &nbsp; Find a record</h2>
+@TRACEHELP@
+<details open><summary>Android · Privacy Dashboard</summary>
+<p>In Settings, open Security &amp; privacy or Privacy, then Privacy dashboard. Choose an available permission and look for Claude. Save a screenshot with the date or note the exact event below. Use a different label for each phone. If you no longer have the app, you can still make a written request through the letter builder.</p>
+<p><strong>No phone-specific receipt has been verified here.</strong> What helps most is a dated record and an answer from Anthropic for that device. If you have no dashboard history, select Android below and enter what you do know. Prepare a copy for Anthropic Privacy in step 4.</p>
+<p>Google documents 24 hours of history for Android 12 and seven days for Android 13. Menus vary. Checks outside the permissions shown can be missing. <a href="https://support.google.com/android/answer/13530434?hl=en" target="_blank" rel="noopener noreferrer">Google’s instructions ↗</a></p></details>
+<details><summary>Android · Review a Claude activity report from USB</summary>
+<p>On a trusted computer already authorized for Android debugging, the optional <a href="claude-android-helper.zip" download>Android helper ZIP</a> can make a Claude-only report. Read the instructions first. No debugging setup is necessary to use the dashboard option above. Ordinary USB file transfer cannot show another app’s private records.</p>
+<p>Choose <b>Android · Paper Trail JSON</b> below. Open <b>Private details</b> in step 3 for dated operations, rejections and daily network totals. The review draft includes the app version, installation and update dates if available, and totals for a desktop comparison period. It omits individual operations and the daily breakdown. Add any relevant dates yourself.</p>
+<p>Some versions or work profiles may have limited history. Counters can include ordinary chats and sync, and intervals can cross midnight. Do not infer a test from bytes sent. <a href="https://developer.android.com/tools/dumpsys" target="_blank" rel="noopener noreferrer">Android network records ↗</a></p></details>
+<details><summary>iPhone or iPad · App Privacy Report</summary>
+<p>Open Settings → Privacy &amp; Security → App Privacy Report. If it was enabled, save a copy with Share → Save to Files where available. Choose the original JSON or NDJSON report below. The report covers up to seven days after enabling. Enabling it today cannot recover past activity.</p>
+<p>This app reads Apple’s access and networkActivity records for <code>com.anthropic.claude</code>. An embedded website can cause a network entry. <a href="https://support.apple.com/en-us/102188" target="_blank" rel="noopener noreferrer">Apple’s guide ↗</a> · <a href="https://developer.apple.com/documentation/network/inspecting-app-activity-data" target="_blank" rel="noopener noreferrer">File format ↗</a></p></details>
+<details><summary>Company reply, account records or computer logs</summary>
+<p>Save any original reply separately. Ask <strong>privacy@anthropic.com</strong> for a device-specific answer, copies of fields received, use and retention. Enter only the relevant reply or a short summary, with its date and case reference. Distinguish an account-wide answer from a device-specific one.</p>
+<p>A <a href="https://support.claude.com/en/articles/9450526-export-your-claude-data" target="_blank" rel="noopener noreferrer">Claude account export ↗</a> may contain sensitive conversations. It may omit device checks entirely. Keep full chat exports out of regulator submissions. A <a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude" target="_blank" rel="noopener noreferrer">test-related file ↗</a> alone cannot prove a check ran.</p></details></section>
+<section class="panel"><h2>2 &nbsp; Add one observation</h2>
+<p>Choose a source, then attach a file or enter a note. Add separate entries for different dates or devices. Use a nickname and omit serial numbers, customer details and confidential work.</p>
+<fieldset id="editor">
+<div class="grid"><div><label for="device">Device label</label><input id="device" value="Phone 1" maxlength="60" autocomplete="off"></div><div><label for="kind">Source</label><select id="kind"><option value="android">Android dashboard or screenshot</option><option value="phone">Android · Paper Trail JSON</option><option value="apple">Apple App Privacy Report</option><option value="reply">Company response</option><option value="log">Existing device or app log</option><option value="marker">Desktop marker · Umber Finch JSON</option><option value="har">Existing network archive · HAR</option><option value="other">Other evidence or personal note</option></select></div></div>
+<div id="platformBox" hidden><label for="platform">Source device</label><select id="platform"><option value="unknown">Unknown</option><option value="mac">Mac</option><option value="win">Windows</option><option value="mobile">Android or iPhone</option><option value="other">Other</option></select></div>
+<label for="file">Local file, if available</label><input type="file" id="file"><p class="small" id="hint"></p>
+<label for="when">Date, time and time zone shown on the record</label><input id="when" autocomplete="off" maxlength="100" placeholder="Leave blank if unknown">
+<label for="note">What the record says</label><textarea id="note" rows="4" maxlength="2500" autocomplete="off" placeholder="List only what you observed. For a company reply, quote or summarize the fields it says were collected."></textarea>
+<p class="small">Your note, label and event date will appear in the review draft. Review drafts may include up to five Apple activity times, log times or network events with field codes per record. They omit raw files, domains and data values. Up to 10 MB per file and 25 MB total in this session.</p>
+<div class="buttons"><button id="add">Check and add record</button></div></fieldset>
+<p id="message" role="status"></p></section>
+<section class="panel" id="review"><h2>3 &nbsp; Review the evidence</h2>
+<p class="small">Read each device separately. Missing traces cannot rule out collection. Dates are taken from supplied records and may use different time zones.</p>
+<p id="status" aria-live="polite">No records added.</p>
+<div id="results"></div>
+<div id="nextRequest" hidden><button class="light" id="requestNow">Prepare questions for Anthropic ↓</button>
+<p class="small">You can edit the text before contacting privacy@anthropic.com. No automatic sending.</p></div>
+<p class="priv"><b>Private archive</b> &nbsp; The ZIP includes notes, checksums where available and selected originals except for HAR files. Logs and mobile reports may contain sensitive data. It is unencrypted and may contain other apps’ activity. Store it securely. A checksum helps compare files later. It cannot authenticate the source.</p>
+<div class="buttons"><button id="archive" disabled>Save private ZIP</button><button id="clear" class="text">Clear session</button></div>
+<p class="small">No uploads or automatic saving. Save before closing. Your device may sync downloads to cloud storage.</p></section>
+<section class="panel"><h2>4 &nbsp; Make a separate copy to share</h2>
+<p>Pick an audience and build an editable text report. Review every word. Remove identifying details and include only the relevant, verified facts. The text download includes exactly what you see in the box.</p>
+<label for="audience">Intended recipient</label><select id="audience"><option>FTC</option><option>State consumer office</option><option>Lawyer</option><option>Anthropic Privacy</option></select>
+<div class="buttons"><button id="prepare" disabled>Prepare review copy</button></div>
+<label for="summary">Review and redact</label><textarea id="summary" rows="13" autocomplete="off" disabled></textarea>
+<div class="buttons"><button id="save" disabled>Save reviewed text</button><a href="https://reportfraud.ftc.gov/" target="_blank" rel="noopener noreferrer">FTC ↗</a><a href="index.html#states" target="_blank" rel="noopener noreferrer">State contacts ↗</a><a href="https://mybusinesstree.com/en/search?q=lawyer&amp;near=off" target="_blank" rel="noopener noreferrer">Find a lawyer ↗</a></div>
+<p id="saved" role="status"></p>
+</section>
+<section class="panel" id="community"><h2>Help improve Paper Trail</h2>
+<p>Paper Trail is a free, open-source project for everyday Americans and small businesses. Anyone can check how a finding is calculated, improve a translation or test a new record format.</p>
+<p>Use fictional records when reporting a problem. Never post someone’s logs, screenshots, account details or private ZIP.</p>
+<a href="LICENSE.txt" download>MIT license</a> · <a href="https://mybusinesstree.com/en/contact" rel="noopener noreferrer" target="_blank">Suggest a change or report a bug ↗</a></section>
+<p class="small">Nothing is sent automatically. You can use this HTML file offline. Keep index.html alongside it for the letter builder and state contacts. Linked websites require internet access.</p>
+</main><script>@JS@</script></body></html>
