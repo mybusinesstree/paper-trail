@@ -2,9 +2,13 @@
 
 A free tool for consumers and small businesses reviewing saved Claude records. You can review a file, prepare a separate copy for a regulator or attorney, or write a question for a state office. Use a different label for each device. Downloads, permissions and byte counts alone cannot show that a particular test ran or what was transmitted.
 
+[Open the official app](https://mybusinesstree.com/paper-trail/records.html) · [Read the investigation](https://mybusinesstree.com/paper-trail/index.html) · [Contribute](CONTRIBUTING.md) · [Report a security issue](SECURITY.md) · [Roadmap](ROADMAP.md)
+
+**Keep your evidence private.** GitHub issues and pull requests are public. Only use fictional examples here. The official app and the community edition process selected records locally. Private archive downloads are unencrypted.
+
 ## Build without a network connection
 
-Extract this ZIP and open a terminal inside the folder containing this README. Use Python 3.10 or later. No pip packages, account, API keys or private website checkout are required.
+Clone this repository or extract the source ZIP. Open a terminal in the folder containing this README. Use Python 3.10 or later. No pip packages, account, API keys or private website checkout are required.
 
     python3 build.py
 

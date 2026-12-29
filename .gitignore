@@ -1,0 +1,22 @@
+# Generated app, tests and development dependencies
+/article/
+/web/
+/checks/
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+.env*
+.DS_Store
+
+# Evidence and exports are private. Use synthetic examples in source tests.
+/evidence/
+/private/
+*.har
+*.log
+*.ndjson
+*.zip
+PRIVATE*
+review.txt
+*.pem
+*.key
